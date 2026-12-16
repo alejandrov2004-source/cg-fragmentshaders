@@ -237,6 +237,11 @@ onMounted(() => {
       );
     }
     data.materials.ripple.setFloat("time", performance.now() / 1000);
+    data.materials.custom.setFloat("time", performance.now() / 1000);
+    data.materials.custom.setFloat(
+      "aspect",
+      engine.getRenderWidth() / engine.getRenderHeight(),
+    );
   });
 
   // Render every frame

@@ -7,6 +7,7 @@ in vec2 model_uv;
 // Uniforms
 uniform sampler2D image;
 uniform float time;
+
 // Output
 out vec4 FragColor;
 
