@@ -11,7 +11,7 @@ uniform float aspect;
 out vec4 FragColor;
 
 const float LifeTime = 2.0;
-const int layers = 55;
+const int layers = 50;
 float rnd(float cycle,float layer, float t){
     return fract(sin(cycle*15.3256+layer*98.253+t*40.209)*42452.7654);
 }
@@ -55,7 +55,7 @@ vec4 sprites(float layer, float t, vec2 uv) {
     vec2 spriteUV= crop+(local*0.5+0.5)*window;
     vec3 color=texture(image,spriteUV).rgb;
 
-    float alpha=1.0-progress;
+    float alpha=1.0-pow(progress,2.0);
     return vec4(color,alpha);
 }
 
